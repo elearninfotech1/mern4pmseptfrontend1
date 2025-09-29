@@ -1,0 +1,58 @@
+.bread {
+    background-color: #066c25;
+}
+
+.bread h1 {
+    text-align: center;
+    color: #fff;
+    padding: 25px 0px;
+    font-size: 29px;
+}
+
+.bx_shadow {
+    box-shadow: 2px 2px 6px 3px #bfdec9;
+    padding: 20px;
+}
+
+.aboutus p,
+.offers p {
+    text-align: justify;
+    line-height: 27px;
+}
+
+.aboutus h6 {
+    color: #066c25;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.services h6 {
+    color: #066c25;
+}
+
+.services .serviceBox {
+    box-shadow: 2px 2px 6px 3px #68fc97;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.offers p {
+    border-bottom: 2px dotted #066c25;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+}
+
+iframe {
+    width: 100%;
+    height: 450px;
+}
+
+.services h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.services h1 span {
+    color: #066c25;
+}
